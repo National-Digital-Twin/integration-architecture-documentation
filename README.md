@@ -1,3 +1,5 @@
+![OSPO compliance](https://raw.githubusercontent.com/National-Digital-Twin/ndt-overwatch/sync/governance-badges/repositories/integration-architecture-documentation/ospo-compliance.svg) ![Days since last commit to develop branch](https://raw.githubusercontent.com/National-Digital-Twin/ndt-overwatch/sync/governance-badges/repositories/integration-architecture-documentation/develop-activity.svg) ![Last checked](https://raw.githubusercontent.com/National-Digital-Twin/ndt-overwatch/sync/governance-badges/repositories/integration-architecture-documentation/last-checked.svg)
+
 # README  
 
 **Repository:** `integration-architecture-documentation`  
